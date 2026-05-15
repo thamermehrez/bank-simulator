@@ -10,7 +10,15 @@ public class Client {
         this.prenom = prenom;
     }
 
+    public int getId() {
+        return id;
+    }
+
     public String getNom() {
         return nom;
+    }
+
+    public String getPrenom() {
+        return prenom;
     }
 }
